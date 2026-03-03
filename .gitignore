@@ -1,0 +1,11 @@
+mfe-cart/node_modules 
+mfe-cart/dist
+mfe-catalog/node_modules
+mfe-catalog/dist
+mfe-header/node_modules
+mfe-header/dist
+mfe-lobby/node_modules
+mfe-lobby/dist
+shell/node_modules
+shell/dist
+
